@@ -1,0 +1,30 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+/* Custom styles can be added here */
+@font-face {
+  font-family: "Roboto";
+  src: url("./font/Roboto.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "RobotoSerif";
+  src: url("./font/RobotoSerif.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Hind";
+  src: url("./font/Hind.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+}
+
+@theme {
+  --font-roboto: "Roboto", sans-serif;
+  --font-roboto2: "RobotoSerif", sans-serif;
+  --font-hind: "Hind", sans-serif;
+}
