@@ -26,7 +26,7 @@ export default function HeroSection() {
           </h1>
 
           <p className="mt-4 max-w-2xl text-lg font-semibold font-roboto text-[#FFB326] md:text-4xl md:mt-2">
-            Senior Cathodic Protection Engineer - Certified NACE CP # 3
+            Senior Cathodic Protection Engineer - Certified NACE CP Design Pro # 3
             Technologist
           </p>
 

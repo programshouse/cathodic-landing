@@ -10,6 +10,7 @@ const linkToId = {
   Contact: "contact",
 };
 
+
 const DASHBOARD_URL = "http://dashboard.cpdesignpro.com/";
 
 export default function Navbar({ active = "Home", onNavClick }) {
@@ -23,8 +24,9 @@ export default function Navbar({ active = "Home", onNavClick }) {
     setIsOpen(false);
   };
 
+
   return (
-    <nav className="w-full border-b border-gray-100 bg-white">
+    <nav className="sticky top-0 z-50 w-full border-b border-gray-100 bg-white">
       <div className="mx-auto flex w-full max-w-8xl items-center px-4 py-3 md:px-6">
         <div className="flex flex-1 items-center gap-3">
           <div className="flex h-10 w-10 items-center justify-center rounded-full border border-gray-200 overflow-hidden bg-white">
@@ -65,7 +67,7 @@ export default function Navbar({ active = "Home", onNavClick }) {
             rel="noreferrer"
             className="cursor-pointer rounded-lg border border-[#002F61] px-6 py-2 font-medium text-center text-[#002F61] hover:bg-[#f5f7fb]"
           >
-            Access Dashboard
+            Access CP Design Pro Dashboard
           </a>
         </div>
 
@@ -111,7 +113,7 @@ export default function Navbar({ active = "Home", onNavClick }) {
               rel="noreferrer"
               className="w-full max-w-xs cursor-pointer rounded-lg border border-[#002F61] px-4 py-2 font-medium text-[#002F61] hover:bg-[#f5f7fb]"
             >
-              Access Dashboard
+              Access CP Design Pro Dashboard
             </a>
           </div>
         </div>
