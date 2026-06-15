@@ -10,9 +10,6 @@ const linkToId = {
   Contact: "contact",
 };
 
-
-const DASHBOARD_URL = "http://dashboard.cpdesignpro.com/";
-
 export default function Navbar({ active = "Home", onNavClick }) {
   const [isOpen, setIsOpen] = useState(false);
 
@@ -60,17 +57,6 @@ export default function Navbar({ active = "Home", onNavClick }) {
           })}
         </div>
 
-        <div className="hidden flex-1 items-center justify-end gap-5 text-sm font-roboto md:flex">
-          <a
-            href={DASHBOARD_URL}
-            target="_blank"
-            rel="noreferrer"
-            className="cursor-pointer rounded-lg border border-[#002F61] px-6 py-2 font-medium text-center text-[#002F61] hover:bg-[#f5f7fb]"
-          >
-            Access CP Design Pro Dashboard
-          </a>
-        </div>
-
         <button
           className="ml-auto inline-flex items-center justify-center rounded-md border border-gray-200 p-2 text-[#002F61] md:hidden cursor-pointer"
           onClick={() => setIsOpen((prev) => !prev)}
@@ -104,17 +90,6 @@ export default function Navbar({ active = "Home", onNavClick }) {
                 </button>
               );
             })}
-          </div>
-
-          <div className="mt-4 flex flex-col items-center gap-2 text-sm font-roboto">
-            <a
-              href={DASHBOARD_URL}
-              target="_blank"
-              rel="noreferrer"
-              className="w-full max-w-xs cursor-pointer rounded-lg border border-[#002F61] px-4 py-2 font-medium text-[#002F61] hover:bg-[#f5f7fb]"
-            >
-              Access CP Design Pro Dashboard
-            </a>
           </div>
         </div>
       )}

@@ -1,6 +1,8 @@
 import React from "react";
 import profileImg from "../../public/assets/images/hero.png";
 
+const DASHBOARD_URL = "http://dashboard.cpdesignpro.com/";
+
 export default function HeroSection() {
   const scrollToSection = (id) => {
     const el = document.getElementById(id);
@@ -35,20 +37,33 @@ export default function HeroSection() {
             advanced corrosion protection solutions.
           </p>
 
-          <div className="mt-8 flex flex-wrap items-center justify-center gap-5 md:justify-start">
-            <button
-              className="cursor-pointer rounded-lg bg-[#002F61] px-6 py-3 text-lg font-medium font-roboto text-white shadow-sm hover:bg-[#0c1b3a]"
-              onClick={() => scrollToSection("projects")}
-            >
-              View My Work
-            </button>
+          <div className="mt-8 space-y-4">
+            <div className="flex flex-wrap items-center justify-center gap-5 md:justify-start">
+              <button
+                className="cursor-pointer rounded-lg bg-[#002F61] px-6 py-3 text-lg font-medium font-roboto text-white shadow-sm hover:bg-[#0c1b3a]"
+                onClick={() => scrollToSection("projects")}
+              >
+                View My Work
+              </button>
 
-            <button
-              className="cursor-pointer rounded-lg border border-[#002F61] px-6 py-3 text-lg font-medium font-roboto text-[#002F61] hover:bg-[#f5f7fb]"
-              onClick={() => scrollToSection("contact")}
-            >
-              Contact Me
-            </button>
+              <button
+                className="cursor-pointer rounded-lg border border-[#002F61] px-6 py-3 text-lg font-medium font-roboto text-[#002F61] hover:bg-[#f5f7fb]"
+                onClick={() => scrollToSection("contact")}
+              >
+                Contact Me
+              </button>
+            </div>
+
+            <div className="flex justify-center md:justify-start">
+              <a
+                href={DASHBOARD_URL}
+                target="_blank"
+                rel="noreferrer"
+                className="cursor-pointer rounded-lg bg-[#002F61] text-white px-6 py-3 text-lg font-medium font-roboto text-center "
+              >
+                Access CP Design Pro Dashboard
+              </a>
+            </div>
           </div>
         </div>
       </div>
